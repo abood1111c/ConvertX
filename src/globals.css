@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-dark-bg text-white;
+}
+
+body.light {
+  @apply bg-light-bg text-gray-900;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-surface;
+}
+
+body.light ::-webkit-scrollbar-track {
+  @apply bg-light-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary-700 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary-600;
+}
+
+/* Smooth transitions */
+button, a, input, select {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Loading animation */
+.loading {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Glass morphism */
+.glass {
+  @apply backdrop-blur-md bg-opacity-10;
+}
+
+/* Custom gradient */
+.gradient-primary {
+  background: linear-gradient(135deg, #ff6d00 0%, #ff7a00 100%);
+}
+
+.gradient-dark {
+  background: linear-gradient(135deg, #1E1E1E 0%, #141414 100%);
+}
